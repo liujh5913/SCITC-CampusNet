@@ -19,7 +19,7 @@ A tray-resident auto-login tool for the campus portal, reconnecting within secon
 </div>
 
 > [!IMPORTANT]
-> Before the first run, copy `config.example.json` to `config.json` and fill in your username and password.
+> You need a `config.json` before the first run: when running from source, copy `config.example.json` to `config.json`; the exe generates a template next to itself on first launch — fill in your credentials and restart.
 > The program reads and writes configuration and logs locally only. Your credentials are never uploaded anywhere.
 
 This project is a modified version of [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC) (MIT License). The original only polled every 60 seconds and logged in whenever a probe failed; this version focuses on detection latency, long-running stability, and readable logs. The authentication protocol analysis was provided by [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds).

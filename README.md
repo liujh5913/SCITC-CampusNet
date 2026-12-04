@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> 首次运行前，请把 `config.example.json` 复制为 `config.json` 并填写账号密码。
+> 首次运行前需要先准备好 `config.json`：源码运行请把 `config.example.json` 复制为 `config.json`；exe 首次启动会在同目录自动生成模板，填好账号密码后重启即可。
 > 程序只在本机读写配置与日志，不会向任何服务器上传你的凭据。
 
 本项目基于 [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC)（MIT License）修改，在原版「60 秒轮询 + 掉线就登」的基础上，补齐了检测及时性、常驻运行和日志可读性。认证协议部分参考了 [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds) 学长的抓包分析。
