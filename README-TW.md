@@ -22,7 +22,7 @@
 > 首次執行前需要先準備好 `config.json`：原始碼執行請把 `config.example.json` 複製為 `config.json`；exe 首次啟動會在相同目錄自動產生範本，填好帳號密碼後重新啟動即可。
 > 程式只在本機讀寫設定與日誌，不會向任何伺服器上傳你的憑證。
 
-本專案基於 [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC)（MIT License）修改，在原版「60 秒輪詢 + 斷線就登入」的基礎上，補齊了偵測及時性、常駐執行和日誌可讀性。認證協定部分參考了 [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds) 學長的抓包分析。
+本專案基於 [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC)（MIT License）修改，在原版「60 秒輪詢 + 斷線就登入」的基礎上，補齊了偵測及時性、常駐執行和日誌可讀性。認證協定的抓包分析由原倉庫作者 告辞 完成；更早的靈感來自 [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds) 學長的 [SCITC-xiaoyuanwifi](https://github.com/xiaoxiaoguai-yyds/SCITC-xiaoyuanwifi) 專案。
 
 ## ✨ 功能特色
 
@@ -246,8 +246,8 @@ Copyright (c) 2026 HomoOS (modifications)
 
 ## 🙏 致謝
 
-- [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC)：本專案的起點
-- [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds)：認證協定的抓包分析
+- [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds)：更早的 [SCITC-xiaoyuanwifi](https://github.com/xiaoxiaoguai-yyds/SCITC-xiaoyuanwifi) 專案，為本專案提供了最初的靈感
+- [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC)：原版腳本，認證協定的抓包分析由作者 告辞 完成
 
 ## ⚠️ 免責聲明
 

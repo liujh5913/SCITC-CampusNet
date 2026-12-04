@@ -22,7 +22,7 @@ A tray-resident auto-login tool for the campus portal, reconnecting within secon
 > You need a `config.json` before the first run: when running from source, copy `config.example.json` to `config.json`; the exe generates a template next to itself on first launch — fill in your credentials and restart.
 > The program reads and writes configuration and logs locally only. Your credentials are never uploaded anywhere.
 
-This project is a modified version of [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC) (MIT License). The original only polled every 60 seconds and logged in whenever a probe failed; this version focuses on detection latency, long-running stability, and readable logs. The authentication protocol analysis was provided by [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds).
+This project is a modified version of [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC) (MIT License). The original only polled every 60 seconds and logged in whenever a probe failed; this version focuses on detection latency, long-running stability, and readable logs. The packet-capture analysis of the authentication protocol was done by the original author 告辞; the earlier inspiration came from [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds)'s [SCITC-xiaoyuanwifi](https://github.com/xiaoxiaoguai-yyds/SCITC-xiaoyuanwifi) project.
 
 ## ✨ Features
 
@@ -246,8 +246,8 @@ Copyright (c) 2026 HomoOS (modifications)
 
 ## 🙏 Acknowledgements
 
-- [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC): where this project started
-- [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds): packet-capture analysis of the authentication protocol
+- [xiaoxiaoguai-yyds](https://github.com/xiaoxiaoguai-yyds): the earlier [SCITC-xiaoyuanwifi](https://github.com/xiaoxiaoguai-yyds/SCITC-xiaoyuanwifi) project, which provided the original inspiration
+- [GaoCi9008/SCITC-CMCC](https://github.com/GaoCi9008/SCITC-CMCC): the original script; the packet-capture analysis was done by its author 告辞
 
 ## ⚠️ Disclaimer
 
