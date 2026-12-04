@@ -67,6 +67,18 @@ Requirements: Python 3.8+, dependencies listed in [`requirements.txt`](requireme
 
 ## 🚀 Quick Start
 
+### Option 1: Download the exe (recommended, no Python needed)
+
+1. Open [Releases](https://github.com/liujh5913/SCITC-CampusNet/releases/latest) and download `校园网.exe`
+2. Put it in a permanent folder (e.g. `D:\CampusNet\`) and double-click it
+3. The first run creates `config.json` next to the exe; fill in your credentials and restart it
+4. The icon appears in the `^` overflow area of the taskbar
+
+> [!NOTE]
+> The exe is built with PyInstaller and is not code-signed, so SmartScreen or some antivirus tools may warn about an unknown publisher. The full source is public; use the source option below if you prefer.
+
+### Option 2: Run from source
+
 ```powershell
 git clone https://github.com/liujh5913/SCITC-CampusNet.git
 cd SCITC-CampusNet
@@ -189,6 +201,19 @@ Check Settings → System → Notifications for this program, and make sure Focu
 <summary>Always "宽带账号在线超过最大数" (too many online devices)</summary>
 
 The account is already online elsewhere. If a backup account is configured, the program switches automatically; otherwise unbind unused devices on the campus self-service page.
+
+</details>
+
+<details>
+<summary>It always says "offline" even though the network works</summary>
+
+The probe endpoint is probably blocked or down. Point `internet_check_url` at another vendor's equivalent endpoint:
+
+- Xiaomi: `http://connect.rom.miui.com/generate_204`
+- Google: `http://gstatic.com/generate_204`
+- Cloudflare: `http://cp.cloudflare.com/generate_204`
+
+They all follow the "HTTP 204 means internet reachable" convention, so any of them works.
 
 </details>
 

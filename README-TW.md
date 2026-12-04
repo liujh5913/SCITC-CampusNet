@@ -67,6 +67,18 @@
 
 ## 🚀 快速開始
 
+### 方式一：下載 exe（推薦，無需安裝 Python）
+
+1. 開啟 [Releases](https://github.com/liujh5913/SCITC-CampusNet/releases/latest)，下載 `校园网.exe`
+2. 放到一個固定目錄（例如 `D:\CampusNet\`），雙擊執行
+3. 首次執行會在相同目錄產生 `config.json`，填好帳號密碼後重新啟動
+4. 圖示會出現在工作列右下角的 `^` 溢出區
+
+> [!NOTE]
+> exe 由 PyInstaller 打包，未做程式碼簽章，SmartScreen 或部分防毒軟體可能提示「未知發行者」。原始碼完全公開，介意者可改用下方的原始碼執行方式。
+
+### 方式二：原始碼執行
+
 ```powershell
 git clone https://github.com/liujh5913/SCITC-CampusNet.git
 cd SCITC-CampusNet
@@ -189,6 +201,19 @@ Windows 預設把新程式的圖示摺疊進工作列的 `^` 溢出區。點開�
 <summary>一直提示「寬頻帳號線上超過最大數」</summary>
 
 說明帳號已在其他裝置登入。若設定了備用帳號，程式會自動切換；否則請到校園網路自助服務頁面解綁不用的裝置。
+
+</details>
+
+<details>
+<summary>一直顯示「斷線」，但網路其實是通的</summary>
+
+多半是偵測位址被攔截或失效。`internet_check_url` 可以換成其它廠商的同類端點，例如：
+
+- 小米：`http://connect.rom.miui.com/generate_204`
+- Google：`http://gstatic.com/generate_204`
+- Cloudflare：`http://cp.cloudflare.com/generate_204`
+
+它們都遵循「回傳 204 = 外網可達」的約定，換一個仍可正常運作。
 
 </details>
 

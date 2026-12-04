@@ -1,4 +1,5 @@
 import os
+import sys
 import json
 import re
 import socket
@@ -17,7 +18,11 @@ import requests
 # ==================== 配置 ====================
 # 账号等敏感信息外置在同目录的 config.json（不存在时首次运行会自动生成）。
 # 想改账号/间隔，直接编辑 config.json 并重启即可，不需要改动本文件。
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if getattr(sys, "frozen", False):
+    # PyInstaller 打包后 __file__ 指向临时解压目录，配置和日志必须放在 exe 同级目录
+    SCRIPT_DIR = os.path.dirname(os.path.abspath(sys.executable))
+else:
+    SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(SCRIPT_DIR, "config.json")
 # 注意：config.json 里是明文账号密码，请不要提交到 git，也不要随意分享。
 

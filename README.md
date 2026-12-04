@@ -67,6 +67,18 @@
 
 ## 🚀 快速开始
 
+### 方式一：下载 exe（推荐，无需安装 Python）
+
+1. 打开 [Releases](https://github.com/liujh5913/SCITC-CampusNet/releases/latest)，下载 `校园网.exe`
+2. 放到一个固定目录（例如 `D:\CampusNet\`），双击运行
+3. 首次运行会在同目录生成 `config.json`，填好账号密码后重新启动
+4. 图标会出现在任务栏右下角的 `^` 溢出区
+
+> [!NOTE]
+> exe 由 PyInstaller 打包，未做代码签名，SmartScreen 或部分杀毒软件可能提示「未知发布者」。源码完全公开，介意的话可以改用下面的源码运行方式。
+
+### 方式二：源码运行
+
 ```powershell
 git clone https://github.com/liujh5913/SCITC-CampusNet.git
 cd SCITC-CampusNet
@@ -189,6 +201,19 @@ Windows 默认把新程序的图标折叠进任务栏的 `^` 溢出区。点开�
 <summary>一直提示「宽带账号在线超过最大数」</summary>
 
 说明账号已在其他设备登录。若配置了备用账号，程序会自动切换；否则请到校园网自助服务页面解绑不用的设备。
+
+</details>
+
+<details>
+<summary>一直显示「掉线」，但网络其实是通的</summary>
+
+多半是探测地址被拦截或失效。`internet_check_url` 可以换成其它厂商的同类端点，例如：
+
+- 小米：`http://connect.rom.miui.com/generate_204`
+- Google：`http://gstatic.com/generate_204`
+- Cloudflare：`http://cp.cloudflare.com/generate_204`
+
+它们都遵循「返回 204 = 外网可达」的约定，换一个仍可正常工作。
 
 </details>
 
