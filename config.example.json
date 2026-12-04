@@ -1,0 +1,23 @@
+{
+  "auth_host": "10.2.1.27",
+  "auth_path": "/api/portal/webauth",
+  "user_id": "你的账号",
+  "passwd": "你的密码",
+  "backup_user_id": "",
+  "backup_passwd": "",
+  "wlanacname": "SCITC-BRAS-ME60",
+  "mac": "",
+  "campus_ssid": "",
+  "timeout": 8,
+  "probe_timeout": 5,
+  "retry_times": 3,
+  "retry_interval": 5,
+  "online_check_interval": 60,
+  "fast_probe_min": 5,
+  "fast_probe_max": 10,
+  "offline_check_base": 2,
+  "offline_check_max": 8,
+  "internet_check_url": "http://connectivitycheck.platform.hicloud.com/generate_204",
+  "log_file": "campus_login.log",
+  "log_keep_days": 7
+}
